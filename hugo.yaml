@@ -7,6 +7,14 @@ title: '我的个人日记本'
 # 摘要长度（首页由模板统一截断展示，这里保留极大值以防摘要被切）
 summaryLength: 999999
 
+# 允许发布日期为「未来」的页面。
+# 原因：日记只写日期不写时刻，Hugo 按 UTC 00:00 解析，
+# 北京时间当天 08:00 之前该日期仍属未来，页面会被跳过不生成。
+buildFuture: true
+
+# 时区，避免日期边界判断出错
+timeZone: 'Asia/Shanghai'
+
 # 首页每页显示的文章数
 pagination:
   pagerSize: 6
